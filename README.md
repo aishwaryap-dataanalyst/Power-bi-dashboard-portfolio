@@ -916,6 +916,105 @@ Here are 5 concise recommendations:
 "Interactive dashboard file" : dashboard14.pbix
 "Heart Disease Analysis Dashboard" : dashboard14.png
 
+## Dashboard 15  Credit Card Analysis | SQL & Power BI
+
+Project Overview
+
+This project focuses on analyzing credit card transactions and customer behavior using SQL and Power BI.
+
+The project consists of two interactive dashboards designed to provide insights into revenue performance, transaction trends, customer demographics, spending patterns, and credit card usage.
+
+Project Objectives
+
+- Analyze overall credit card revenue and transaction performance.
+- Understand customer spending behavior and income distribution.
+- Identify revenue contributions across card categories.
+- Analyze customer demographics based on age, gender, education, and marital status.
+- Evaluate transaction trends across quarters and weeks.
+- Explore revenue patterns across different job roles and expenditure types.
+
+Tools & Technologies
+
+- SQL: Data querying and analysis.
+- Power BI: Data modeling, DAX, and interactive dashboard development.
+- Power Query: Data transformation and preparation.
+- DAX: Measures and calculated metrics.
+- Data Visualization: Interactive charts, KPIs, and slicers.
+
+1. Credit Card Transaction Report
+
+Page1: cc_transaction
+This dashboard provides an overview of credit card transaction performance and revenue distribution.
+
+Key Performance Indicators (KPIs):
+
+- Total Revenue: 57M
+- Total Transactions: 46M
+- Total Interest: 7.98M
+- Additional transaction metric: 667K
+
+Key Analysis:
+
+- Revenue and transaction count by quarter.
+- Revenue by job category.
+- Revenue by expenditure type.
+- Revenue by education level.
+- Revenue by card category.
+- Revenue by card usage type.
+
+2. Credit Card Customer Report
+Page2: cc_customer
+This dashboard focuses on customer demographics, income patterns, and spending behavior.
+
+Key Performance Indicators (KPIs):
+
+- Revenue: 57M
+- Income: 588M
+- Interest: 7.98M
+- Customer Satisfaction Score (CSS): 3.19
+
+Key Analysis:
+
+- Weekly revenue trends.
+- Revenue by marital status.
+- Revenue by age group.
+- Revenue by dependent count.
+- Revenue by education level.
+- Revenue by income group.
+- Top 5 states by revenue.
+
+Interactive Features
+
+- Quarterly filters.
+- Week start date slicer.
+- Credit card category filters.
+- Card usage filters.
+- Customer demographic analysis.
+- Interactive visuals for exploring business performance.
+- Customer distribution by gender(male vs female using tree map visual).
+
+
+Key Learnings
+
+- Working with SQL for data analysis.
+- Connecting SQL data with Power BI.
+- Creating meaningful DAX measures.
+- Building interactive dashboards.
+- Analyzing customer behavior and financial performance.
+- Presenting business insights through data visualization.
+
+Conclusion
+
+This project demonstrates an end-to-end approach to credit card data analysis using SQL and Power BI. It transforms transaction and customer data into interactive dashboards that help understand business performance, customer segmentation, and revenue trends.
+
+Project Type: Data Analytics | Business Intelligence
+Tools: SQL | Power BI | DAX | Power Query
+
+📸 Dashboard Preview
+"Interactive dashboard file" : dashboard15.pbix
+"Credit Card Analysis Dashboard" : dashboard15_page1.png ,dashoard15_page2.png.
+
+
 ## Dashboard 16 –Chocolate Sales Dashboard | Power BI
 
 📊 Project Overview
