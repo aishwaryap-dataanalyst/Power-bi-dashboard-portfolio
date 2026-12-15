@@ -1072,7 +1072,7 @@ The dashboard enables stakeholders to monitor revenue and order performance, com
 🎯 Project Objectives
 
 - Track overall sales, order volume, and quantity sold across selected periods.
-- Measure month-over-month (MoM) growth using percentage and absolute variance.
+- Measure month-on-month (MoM) growth using percentage and absolute variance.
 - Compare weekday vs. weekend performance and daily/hourly sales distribution.
 - Evaluate sales and growth across individual store locations: Hell's Kitchen, Lower Manhattan, and Astoria.
 - Analyze revenue and trends across product categories and product types.
@@ -1187,6 +1187,12 @@ Custom Tooltip 2 — Day & Hour-Based Analysis
 "Day and Hour Custom Tooltip" (assets/day-hour-tooltip.png)
 
 ---
+📁 Project Files
+
+- "dashboard17.pbix" – Power BI dashboard file
+- "dashboard17.png" – Dashboard preview
+- "dashboard17_page1.png" – Dashboard preview
+- "dashboard17_page2.png" – Dashboard preview
 
 📌 Conclusion
 
@@ -1195,13 +1201,6 @@ This project demonstrates how Microsoft Power BI can transform raw transactional
 By combining executive KPIs, time-based analysis, product performance, store-level comparisons, and custom report-page tooltips, the dashboard provides a comprehensive view of coffee shop sales performance and supports data-driven business decisions.
 
 ---
-📁 Project Files
-
-- "dashboard17.pbix" – Power BI dashboard file
-- "dashboard17.png" – Dashboard preview
-- "dashboard17_page1.png" – Dashboard preview
-- "dashboard17_page2.png" – Dashboard preview
-
 
 Project Category: Data Analytics | Business Intelligence
 
