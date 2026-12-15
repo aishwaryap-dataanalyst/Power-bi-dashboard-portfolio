@@ -1059,6 +1059,154 @@ Turning sales data into actionable insights through interactive dashboards and b
 
 Developed using Microsoft Power BI | Data Analytics & Business Intelligence Portfolio
 
+
+## Dashboard 17 –Coffee Shop Sales Analysis | Power BI Dashboard
+
+📌 Project Overview
+
+This project analyzes coffee shop sales performance using Microsoft Power BI, transforming raw transactional sales data into an interactive business intelligence report across products, store branches, days, and hours.
+
+The dashboard enables stakeholders to monitor revenue and order performance, compare results against the previous month (vs. LM), identify weekday and weekend purchasing patterns, and analyze peak business hours.
+
+---
+🎯 Project Objectives
+
+- Track overall sales, order volume, and quantity sold across selected periods.
+- Measure month-over-month (MoM) growth using percentage and absolute variance.
+- Compare weekday vs. weekend performance and daily/hourly sales distribution.
+- Evaluate sales and growth across individual store locations: Hell's Kitchen, Lower Manhattan, and Astoria.
+- Analyze revenue and trends across product categories and product types.
+- Provide contextual insights through custom report-page tooltips without cluttering the main dashboard.
+
+---
+
+📊 Key Performance Indicators (KPIs)
+
+The following values represent the March 2023 filtered view ("Month Year: Mar 2023"). All KPIs update dynamically based on report filters.
+
+KPI| Value (Mar 2023)| MoM Comparison
+Total Sales| $98,834.70| +29.8% (+22.7K vs LM)
+Total Orders| 21,229| +29.8% (+4.9K vs LM)
+Total Quantity Sold| 30,406| +29.1% (+6.9K vs LM)
+
+---
+
+📈 Dashboard Features
+
+1. Executive KPI Cards & Monthly Trends
+
+- KPI cards displaying Total Sales, Total Orders, and Total Quantity Sold.
+- Month-over-month percentage growth and absolute variance comparisons.
+- Sparklines to visualize performance trends.
+- Daily sales trend analysis with an average reference line to identify high- and low-performing days.
+
+2. Time-Based Analysis
+
+- Weekday vs. Weekend Analysis: Donut chart and summary comparison of weekday and weekend sales.
+- Day & Hour Heatmap Matrix: Interactive matrix covering Monday to Sunday and different hours of the day.
+- Daily and hourly summary charts to identify sales patterns and peak business periods.
+
+3. Product Performance Analysis
+
+- Sales by Product Category: Analysis across Coffee, Tea, Bakery, Drinking Chocolate, Coffee Beans, Branded, Loose Tea, Flavours, and Packaged Chocolate.
+- Category-level sales and growth comparisons.
+- Sales by Product Type: Detailed performance analysis across individual products, including Barista Espresso, Brewed Chai Tea, Hot Chocolate, Brewed Black Tea, Brewed Herbal Tea, Scone, and Drip Coffee.
+- Product-level ranking and growth indicators.
+
+4. Store Location Analysis
+
+- Branch-level sales comparison across Hell's Kitchen, Lower Manhattan, and Astoria.
+- Month-over-month growth analysis for individual locations.
+- Identification of differences in store performance.
+
+5. Interactive Filters & Custom Report-Page Tooltips
+
+Interactive Filters
+
+- Month Year dropdown slicer.
+- Calendar-based date selection with weekday headers.
+- Cross-filtering between dashboard visuals.
+
+Custom Tooltip 1 — Date-Based Sales Analysis
+
+Developed a dedicated report-page tooltip that displays contextual information for the selected date:
+
+- Total Sales
+- Total Orders
+- Total Quantity Sold
+- Donut chart comparing sales and quantity.
+- Growth indicators and performance comparison.
+
+Custom Tooltip 2 — Day & Hour-Based Sales Analysis
+
+Developed a second report-page tooltip to provide detailed insights for a selected day and hour:
+
+- Total Sales
+- Total Orders
+- Total Quantity Sold
+- Donut chart comparing sales and quantity.
+- Growth indicators and performance comparison.
+
+Both tooltips provide additional information on hover, allowing users to explore detailed performance without navigating away from the main dashboard.
+
+---
+
+💡 Key Business Insights
+
+- Strong MoM Growth: Sales increased by 29.8%, orders by 29.8%, and quantity sold by 29.1% in March 2023 compared with the previous month.
+- Weekday vs. Weekend: Weekday sales contributed $73,367.3, compared with $25,467.4 on weekends.
+- Core Revenue Drivers: Coffee, Tea, and Bakery are among the leading product categories.
+- Product Performance: Products such as Barista Espresso, Brewed Chai Tea, and Hot Chocolate contribute to category-level sales performance.
+- Hourly Sales Patterns: The heatmap helps identify periods of higher and lower sales activity.
+- Store Performance: Location-level analysis provides visibility into sales and growth across all three branches.
+
+---
+
+🛠️ Tools & Technologies
+
+- Microsoft Power BI: Dashboard development, interactive reports, slicers, and custom report-page tooltips.
+- DAX: KPI calculations, aggregations, and month-over-month performance measures.
+- Power Query: Data cleaning, transformation, and preparation.
+- Data Modeling: Organizing data for effective analysis and reporting.
+- Data Visualization: KPI cards, sparklines, donut charts, bar charts, trend analysis, and heatmap matrix.
+
+---
+
+📷 Dashboard Preview
+
+Main Dashboard — March 2023
+
+"Coffee Shop Sales Dashboard" (assets/coffee-shop-sales-dashboard.png)
+
+Custom Tooltip 1 — Date-Based Analysis
+
+"Date-Based Custom Tooltip" (assets/date-based-tooltip.png)
+
+Custom Tooltip 2 — Day & Hour-Based Analysis
+
+"Day and Hour Custom Tooltip" (assets/day-hour-tooltip.png)
+
+---
+
+📌 Conclusion
+
+This project demonstrates how Microsoft Power BI can transform raw transactional data into an interactive business intelligence solution.
+
+By combining executive KPIs, time-based analysis, product performance, store-level comparisons, and custom report-page tooltips, the dashboard provides a comprehensive view of coffee shop sales performance and supports data-driven business decisions.
+
+---
+📁 Project Files
+
+- "dashboard17.pbix" – Power BI dashboard file
+- "dashboard17.png" – Dashboard preview
+- "dashboard17_page1.png" – Dashboard preview
+- "dashboard17_page2.png" – Dashboard preview
+
+
+Project Category: Data Analytics | Business Intelligence
+
+Created Using: Microsoft Power BI
+
 👩‍💻 Author
 Aishwarya Patil
 Data Analyst | SQL | Power BI | Python | Business Intelligence
