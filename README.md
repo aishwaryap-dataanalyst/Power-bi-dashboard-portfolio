@@ -1206,6 +1206,87 @@ Project Category: Data Analytics | Business Intelligence
 
 Created Using: Microsoft Power BI
 
+## Dashboard 19 –Dentist Performance & Revenue Analysis | Power BI
+
+📌 Project Overview
+
+An interactive Power BI dashboard designed to analyze dentist-level revenue performance, target achievement, revenue variances, and fixed salary across three months: December 2021, January 2022, and February 2022.
+
+The dashboard provides an executive-level overview along with detailed dentist-wise and month-wise performance insights, helping identify revenue trends and evaluate individual target achievements.
+
+📊 Executive KPIs
+
+KPI| Value
+Total Dentists| 10
+Total Revenue| £11,61,000
+Total Revenue Target| £13,29,000
+Revenue Achievement| 87.36%
+Revenue Variance| -£1,68,000
+Total Fixed Salary| £35K
+
+📈 Dashboard Features & Visualizations
+
+1. Interactive Slicers
+
+- Month-wise filtering.
+- Dentist-wise filtering.
+- Dynamic interaction across dashboard visuals.
+
+2. Monthly Revenue Analysis
+
+A column chart comparing total revenue across the selected months.
+
+- December 2021: £410K
+- January 2022: £416K
+- February 2022: £335K
+
+3. Dentist Target Achievement Status
+
+A donut chart showing the distribution of dentists who achieved and did not achieve their revenue targets.
+
+4. Actual vs Target Revenue by Dentist
+
+A horizontal bar chart comparing actual revenue against target revenue for all 10 dentists.
+
+5. Overall Revenue Achievement
+
+A gauge visual displaying overall revenue achievement against the total revenue target.
+
+6. Month-over-Month Performance Matrix
+
+A detailed matrix presenting:
+
+- Dentist-wise revenue.
+- Monthly revenue achievement percentage.
+- Revenue variance.
+- Monthly and overall totals.
+
+🛠️ Tools & Technologies
+
+- Power BI Desktop – Dashboard development and visualization.
+- Power Query – Data cleaning and transformation.
+- DAX – Calculated measures and KPI development.
+- Data Modeling – Relationships between dentist master and performance tables.
+
+🔍 Key Insights
+
+- Overall revenue achievement stands at 87.36% of the target.
+- The dashboard highlights a revenue shortfall of £1,68,000.
+- January 2022 recorded the highest monthly revenue at £416K.
+- Dentist-level comparisons help identify target achievement gaps.
+- Monthly performance analysis provides visibility into revenue trends and individual contributions.
+
+🎯 Project Objective
+
+The objective of this project is to transform raw dentist performance data into an interactive business intelligence report that supports revenue monitoring, target tracking, and performance evaluation.
+
+📁 Project Files
+
+- "dashboard19.pbix" – Power BI dashboard file
+- "dashboard19.png" – Dashboard preview
+---
+Developed using Power BI | Data Analytics | DAX | Power Query | Data Modeling
+
 👩‍💻 Author
 Aishwarya Patil
 Data Analyst | SQL | Power BI | Python | Business Intelligence
